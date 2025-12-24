@@ -1,0 +1,354 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f0f2f5;
+  color: #333;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 60px;
+  background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://img.freepik.com/free-photo/silhouetted-couple-sit-bench-autumn-tree-generative-ai_188544-12574.jpg?w=740&q=80');
+  background-size: cover;
+  background-position: center;
+  color: white;
+}
+
+.menu {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.menu a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.signin-btn {
+  width: 100px;
+  height: 35px;
+  background-color: #c74467;
+  border-radius: 15px 0 15px 0;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.signin-btn:hover {
+  background-color: #a33352;
+}
+
+/* Header Section */
+.hero-header {
+  display: flex;
+  background-color: #fdd3da;
+  margin: 30px auto;
+  border-radius: 20px;
+  overflow: hidden;
+  max-width: 1200px;
+  min-height: 400px;
+  align-items: center;
+}
+
+.hero-image {
+  width: 50%;
+  height: 400px;
+  object-fit: cover;
+}
+
+.header-info {
+  flex: 1;
+  padding: 40px;
+}
+
+.header-info h1 {
+  font-size: 28px;
+  color: #be5163;
+  margin-bottom: 15px;
+}
+
+.header-info p {
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+
+.learn-more {
+  padding: 12px 30px;
+  background-color: #be5163;
+  color: white;
+  border-radius: 25px;
+  border: none;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.learn-more:hover {
+  background-color: #ffc0cb;
+  color: #000;
+}
+
+/* Cards Section */
+.main-title {
+  text-align: center;
+  margin: 50px 0 30px;
+  font-size: 2.5rem;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+  padding: 20px;
+}
+
+.card {
+  background: #ffffff;
+  width: 320px;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+.img-box {
+  width: 100%;
+  height: 220px;
+}
+
+.img-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.card-content {
+  padding: 25px;
+}
+
+.card-title {
+  font-size: 1.4rem;
+  margin-bottom: 10px;
+}
+
+.star {
+  color: #ff9f43;
+  font-weight: bold;
+  font-size: 0.9rem;
+}
+
+.desc {
+  margin: 15px 0 25px;
+  color: #666;
+  font-size: 0.95rem;
+  height: 50px;
+}
+
+.card-button {
+  display: block;
+  text-align: center;
+  background: #000;
+  color: #fff;
+  padding: 12px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.card-button:hover {
+  background: #333;
+}
+/* Reyting Bo'limi Dizayni */
+.rating-section {
+    padding: 50px 20px;
+    background-color: #fff;
+    margin-top: 50px;
+}
+
+.rating-container {
+    max-width: 900px;
+    margin: 0 auto;
+    overflow-x: auto;
+}
+
+.rating-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+}
+
+.rating-table thead {
+    background-color: #be5163;
+    color: white;
+}
+
+.rating-table th, .rating-table td {
+    padding: 15px 20px;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+}
+
+.rating-table tbody tr:hover {
+    background-color: #fff5f6;
+    cursor: default;
+}
+
+/* Top 3 talikni ajratib ko'rsatish */
+.top-3 td:first-child {
+    font-weight: bold;
+    color: #be5163;
+    font-size: 1.2rem;
+}
+
+.top-3 {
+    background-color: #fff9fa;
+}
+
+.rating-table td:nth-child(3) {
+    font-weight: bold;
+    color: #2ecc71; /* Reyting rangi yashil */
+}
+/* Upcoming Dramas Bo'limi */
+.upcoming-wrapper {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px 50px 60px;
+    flex-wrap: wrap;
+}
+
+.upcoming-card {
+    background: #fff;
+    border: 1px solid #ffe3e8;
+    padding: 25px;
+    width: 300px;
+    border-radius: 15px;
+    position: relative;
+    transition: 0.3s;
+}
+ .section-title {
+  text-align: center;
+  color: #c24569;
+ }
+.upcoming-card:hover {
+    border-color: #ff8fa3;
+    background: #fffcfd;
+}
+
+.date-badge {
+    display: inline-block;
+    background: #ffe3e8;
+    color: #ff6b81;
+    padding: 5px 12px;
+    border-radius: 50px;
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.upcoming-card h3 {
+    font-size: 18px;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.upcoming-card p {
+    font-size: 14px;
+    color: #777;
+    line-height: 1.5;
+}
+/* Footer Dizayni */
+.footer {
+    background-color: #fff;
+    border-top: 1px solid #ffe3e8;
+    padding: 50px 0 20px;
+    margin-top: 50px;
+}
+
+.footer-content {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding: 0 20px;
+    gap: 30px;
+}
+
+.footer-section {
+    flex: 1;
+    min-width: 200px;
+}
+
+.footer-section h4 {
+    color: #ff6b81;
+    margin-bottom: 20px;
+    font-size: 18px;
+}
+
+.footer-section p {
+    color: #888;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.footer-section ul {
+    list-style: none;
+}
+
+.footer-section ul li {
+    margin-bottom: 10px;
+}
+
+.footer-section ul li a {
+    text-decoration: none;
+    color: #777;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.footer-section ul li a:hover {
+    color: #ff6b81;
+    padding-left: 5px;
+}
+
+.socials a {
+    text-decoration: none;
+    color: #ff8fa3;
+    font-size: 14px;
+    margin-right: 15px;
+    font-weight: bold;
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid #fff0f3;
+    color: #bbb;
+    font-size: 13px;
+}
+
+
